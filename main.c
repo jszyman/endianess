@@ -1,4 +1,4 @@
-#include<stdio.h>
+#include <stdio.h>
 
 
 /* ******************************************************************** */
@@ -8,8 +8,8 @@
 #define BITS_PER_BYTE 8
 #define NUM_OF_BYTES_IN_32BIT 4
 
-#define IN_SIZE		4
-#define OUT_SIZE	(IN_SIZE * NUM_OF_BYTES_IN_32BIT)
+#define IN_SIZE	4
+#define OUT_SIZE (IN_SIZE * NUM_OF_BYTES_IN_32BIT)
 
 
 
@@ -27,7 +27,7 @@ typedef enum
 	no_error = 0x00,
 	index_equals_zero,
 	not_enough_output_data_size
-}convert_error;
+} convert_error;
 
 
 /* ******************************************************************** */
